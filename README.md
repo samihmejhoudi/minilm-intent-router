@@ -16,7 +16,8 @@ This project classifies user utterances into 22 predefined intents for smart hom
 ---
 
 ## 🚀 Setup
-
+> ⚠️ **Note:** Model files are not included in this repo (too large for GitHub).
+> You must run the training steps below to generate them before using the API.
 ### 1. Install Dependencies
 ```bash
 # Create and activate virtual environment
