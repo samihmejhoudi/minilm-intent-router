@@ -1,0 +1,49 @@
+# Model Configuration
+model:
+  name: "sentence-transformers/all-MiniLM-L6-v2"
+  max_length: 64
+  num_labels: 22
+# Training Configuration
+training:
+  batch_size: 32
+  learning_rate: 0.00002
+  num_epochs: 10
+  warmup_steps: 100
+  weight_decay: 0.01
+
+# Data Configuration
+data:
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  samples_per_intent: 100
+
+# Inference Configuration
+inference:
+  confidence_threshold: 0.15
+  top_k: 3
+
+# Intents List
+intents:
+  - emergency_stop
+  - sleep
+  - wake
+  - reboot
+  - query_battery
+  - set_silent_mode
+  - increase_volume
+  - decrease_volume
+  - mute
+  - play_music
+  - stop_music
+  - play_previous
+  - play_next
+  - control_light_on
+  - control_light_off
+  - set_brightness
+  - set_color_temp
+  - set_alarm
+  - cancel_alarm
+  - set_reminder
+  - set_ac_temp
+  - unknown

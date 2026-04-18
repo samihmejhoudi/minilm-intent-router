@@ -1,0 +1,1322 @@
+[
+  {
+    "text": "can you cooler light for me",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "start up",
+    "intent": "wake"
+  },
+  {
+    "text": "stop playback",
+    "intent": "stop_music"
+  },
+  {
+    "text": "i need to skip song immediately",
+    "intent": "play_next"
+  },
+  {
+    "text": "could you reboot system",
+    "intent": "reboot"
+  },
+  {
+    "text": "how much charge",
+    "intent": "query_battery"
+  },
+  {
+    "text": "please reboot system",
+    "intent": "reboot"
+  },
+  {
+    "text": "can you stop alarm",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "can you put on music now",
+    "intent": "play_music"
+  },
+  {
+    "text": "let's switch lights on please",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "let's daylight mode right now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "brightness level 30 immediately",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "set light temperature immediately",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "enable silent mode now",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "i need to battery percentage for me",
+    "intent": "query_battery"
+  },
+  {
+    "text": "i need to next track please now",
+    "intent": "play_next"
+  },
+  {
+    "text": "let's restart right now",
+    "intent": "reboot"
+  },
+  {
+    "text": "can you play some music please",
+    "intent": "play_music"
+  },
+  {
+    "text": "i need to reduce volume for me",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "set light brightness",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "please enable lights immediately",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "could you lights on now",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "stop sound for me",
+    "intent": "mute"
+  },
+  {
+    "text": "please lower sound immediately",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "can you turn off the light now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "i want to no lights right now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "volume up",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "let's change ac temperature immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "let's play some music immediately",
+    "intent": "play_music"
+  },
+  {
+    "text": "i want to lights on now",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "deactivate lights right now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "i need to clear alarms for me",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "i need to set air conditioner to 70 immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "i need to turn off alarm",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "next track",
+    "intent": "play_next"
+  },
+  {
+    "text": "can you battery remaining for me",
+    "intent": "query_battery"
+  },
+  {
+    "text": "turn off music right now",
+    "intent": "stop_music"
+  },
+  {
+    "text": "let's check power level now",
+    "intent": "query_battery"
+  },
+  {
+    "text": "i need to turn off sound immediately",
+    "intent": "mute"
+  },
+  {
+    "text": "lower volume",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "i need to ac at 69 degrees pls",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "reboot for me",
+    "intent": "reboot"
+  },
+  {
+    "text": "i want to deactivate lights please",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "let's silence pls",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "let's restart immediately",
+    "intent": "reboot"
+  },
+  {
+    "text": "can you what's the weather please",
+    "intent": "unknown"
+  },
+  {
+    "text": "could you create a reminder for me",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "can you no lights immediately",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "i need to start music for me",
+    "intent": "play_music"
+  },
+  {
+    "text": "could you sing a song immediately",
+    "intent": "unknown"
+  },
+  {
+    "text": "could you turn on lamp right now",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "let's next track please for me",
+    "intent": "play_next"
+  },
+  {
+    "text": "i need to create a reminder pls",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i need to set air conditioner to 70 please",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "could you play song right now",
+    "intent": "play_music"
+  },
+  {
+    "text": "can you silence audio",
+    "intent": "mute"
+  },
+  {
+    "text": "i want to turn on the light please",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "i need to quiet mode immediately",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "sleep immediately",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to previous now",
+    "intent": "play_previous"
+  },
+  {
+    "text": "i want to remind me in 30 minutes for me",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i need to previous track",
+    "intent": "play_previous"
+  },
+  {
+    "text": "set light temperature right now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "could you cancel everything please",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "pause music right now",
+    "intent": "stop_music"
+  },
+  {
+    "text": "can you go to sleep now for me",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to switch lights off immediately",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "pls check power level now",
+    "intent": "query_battery"
+  },
+  {
+    "text": "can you play some music immediately",
+    "intent": "play_music"
+  },
+  {
+    "text": "could you activate lights for me",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "let's skip song now",
+    "intent": "play_next"
+  },
+  {
+    "text": "could you light off now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "please forward now",
+    "intent": "play_next"
+  },
+  {
+    "text": "i want to set alarm 5:45am right now",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "can you start the music please",
+    "intent": "play_music"
+  },
+  {
+    "text": "mute audio right now",
+    "intent": "mute"
+  },
+  {
+    "text": "please play some music",
+    "intent": "play_music"
+  },
+  {
+    "text": "emergency pls",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "can you create alarm 7:15 immediately",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "can you previous for me",
+    "intent": "play_previous"
+  },
+  {
+    "text": "can you disable lights right now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "please next for me",
+    "intent": "play_next"
+  },
+  {
+    "text": "please last song",
+    "intent": "play_previous"
+  },
+  {
+    "text": "let's remind me in 30 minutes",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i want to stop playback now",
+    "intent": "stop_music"
+  },
+  {
+    "text": "let's stop sound",
+    "intent": "mute"
+  },
+  {
+    "text": "silence audio please",
+    "intent": "mute"
+  },
+  {
+    "text": "can you switch lights off now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "remove alarm",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "activate please",
+    "intent": "wake"
+  },
+  {
+    "text": "i want to stop right now right now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "please turn up volume right now",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "go to sleep now",
+    "intent": "sleep"
+  },
+  {
+    "text": "turn off sound",
+    "intent": "mute"
+  },
+  {
+    "text": "i need to rewind to previous please",
+    "intent": "play_previous"
+  },
+  {
+    "text": "turn up volume",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "let's how much charge for me",
+    "intent": "query_battery"
+  },
+  {
+    "text": "can you show battery",
+    "intent": "query_battery"
+  },
+  {
+    "text": "i want to previous song",
+    "intent": "play_previous"
+  },
+  {
+    "text": "i need to start music immediately",
+    "intent": "play_music"
+  },
+  {
+    "text": "i want to cancel everything right now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "let's play some music right now",
+    "intent": "play_music"
+  },
+  {
+    "text": "i need to remind me to call John immediately",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "music on now",
+    "intent": "play_music"
+  },
+  {
+    "text": "can you switch lights off immediately",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "can you dim lights to 20 now",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "i want to reboot now now",
+    "intent": "reboot"
+  },
+  {
+    "text": "i want to do a reboot for me",
+    "intent": "reboot"
+  },
+  {
+    "text": "wake me at 7",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "stop now right now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "please mute volume please",
+    "intent": "mute"
+  },
+  {
+    "text": "let's play song please",
+    "intent": "play_music"
+  },
+  {
+    "text": "let's create reminder please",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i need to alarm for tomorrow 8am now",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "i need to change brightness",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "let's make it louder for me",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "i need to sleep immediately",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to warm white now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "go back",
+    "intent": "play_previous"
+  },
+  {
+    "text": "set color temperature right now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "let's skip to next",
+    "intent": "play_next"
+  },
+  {
+    "text": "please set reminder for meeting now",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "can you show battery now",
+    "intent": "query_battery"
+  },
+  {
+    "text": "can you enable lights immediately",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "pls wake up pls",
+    "intent": "wake"
+  },
+  {
+    "text": "i need to turn on the light",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "let's put on music for me",
+    "intent": "play_music"
+  },
+  {
+    "text": "let's battery percentage immediately",
+    "intent": "query_battery"
+  },
+  {
+    "text": "halt everything now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "reset system pls",
+    "intent": "reboot"
+  },
+  {
+    "text": "can you no lights",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "can you good morning sunshine for me",
+    "intent": "unknown"
+  },
+  {
+    "text": "i need to cool white please",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "please wake up device please",
+    "intent": "wake"
+  },
+  {
+    "text": "i need to set cooling to 71",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "let's stop immediately now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "could you wake up device please",
+    "intent": "wake"
+  },
+  {
+    "text": "can you come online please",
+    "intent": "wake"
+  },
+  {
+    "text": "let's enter sleep mode",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to set temp to 73 immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "i want to daylight mode right now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "can you clear alarms",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "could you lights please immediately",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "i want to turn off lights",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "i want to alarm at 8 o'clock for me",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "i want to disable lights now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "can you set air conditioner to 70",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "please skip this immediately",
+    "intent": "play_next"
+  },
+  {
+    "text": "could you warm light now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "please sing a song",
+    "intent": "unknown"
+  },
+  {
+    "text": "could you turn up volume now",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "start the music now",
+    "intent": "play_music"
+  },
+  {
+    "text": "i need to what's 2 plus 2 please",
+    "intent": "unknown"
+  },
+  {
+    "text": "can you good morning sunshine immediately",
+    "intent": "unknown"
+  },
+  {
+    "text": "i need to adjust light level please",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "can you stop alarm for me",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "pls mute audio right now",
+    "intent": "mute"
+  },
+  {
+    "text": "could you disable lights right now",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "can you remove the alarm for me",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "i need to start playing now",
+    "intent": "play_music"
+  },
+  {
+    "text": "could you cancel alarm",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "can you set temp to 73 right now",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "could you stop immediately now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "please turn on",
+    "intent": "wake"
+  },
+  {
+    "text": "ac at 69 degrees immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "please set reminder for meeting for me",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i want to cancel everything for me",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "i need to stop audio",
+    "intent": "stop_music"
+  },
+  {
+    "text": "please turn off audio right now",
+    "intent": "mute"
+  },
+  {
+    "text": "set reminder for meeting",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i want to lights on immediately",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "can you quiet mode now",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "skip to next immediately",
+    "intent": "play_next"
+  },
+  {
+    "text": "can you brightness at 100 for me",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "enter sleep mode right now",
+    "intent": "sleep"
+  },
+  {
+    "text": "please reboot the device for me",
+    "intent": "reboot"
+  },
+  {
+    "text": "can you stop alarm please",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "let's reset system immediately",
+    "intent": "reboot"
+  },
+  {
+    "text": "i want to daylight mode immediately",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "i need to set temp to 73 right now",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "pls activate silent mode right now",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "could you daylight mode for me",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "please next right now",
+    "intent": "play_next"
+  },
+  {
+    "text": "please start music now",
+    "intent": "play_music"
+  },
+  {
+    "text": "i need to turn on lights immediately",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "can you set brightness to 50 immediately",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "i want to start music immediately",
+    "intent": "play_music"
+  },
+  {
+    "text": "i need to no lights for me",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "skip song",
+    "intent": "play_next"
+  },
+  {
+    "text": "please raise volume immediately",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "higher volume",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "let's turn off lamp for me",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "set temp to 73 immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "i want to goodnight immediately",
+    "intent": "sleep"
+  },
+  {
+    "text": "could you set alarm 5:45am for me",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "mute volume",
+    "intent": "mute"
+  },
+  {
+    "text": "i want to alarm for tomorrow 8am",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "do a reboot right now",
+    "intent": "reboot"
+  },
+  {
+    "text": "please color temp 3000k immediately",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "i want to adjust temperature to 74",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "play music right now",
+    "intent": "play_music"
+  },
+  {
+    "text": "i need to switch on lights right now",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "let's set brightness 60 percent for me",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "could you good morning right now",
+    "intent": "wake"
+  },
+  {
+    "text": "can you cancel everything",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "let's adjust temperature to 74 right now",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "can you set brightness 60 percent pls",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "switch to sleep right now",
+    "intent": "sleep"
+  },
+  {
+    "text": "please ac at 69 degrees right now",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "i need to do not disturb right now",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "please make it quieter please",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "can you do not disturb now",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "what's 2 plus 2 now",
+    "intent": "unknown"
+  },
+  {
+    "text": "can you delete alarm right now",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "lights off for me",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "could you switch on lights please",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "could you music on please",
+    "intent": "play_music"
+  },
+  {
+    "text": "could you reminder at 3pm now",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "let's mute it pls",
+    "intent": "mute"
+  },
+  {
+    "text": "i need to turn off audio now",
+    "intent": "mute"
+  },
+  {
+    "text": "could you music off please",
+    "intent": "stop_music"
+  },
+  {
+    "text": "let's power on for me",
+    "intent": "wake"
+  },
+  {
+    "text": "can you alarm for tomorrow 8am",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "can you halt everything now",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "could you activate sleep mode now",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to previous song",
+    "intent": "play_previous"
+  },
+  {
+    "text": "freeze for me",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "i want to play last",
+    "intent": "play_previous"
+  },
+  {
+    "text": "make it louder",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "let's mute it please",
+    "intent": "mute"
+  },
+  {
+    "text": "let's music off pls",
+    "intent": "stop_music"
+  },
+  {
+    "text": "set to silent",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "could you what can you do",
+    "intent": "unknown"
+  },
+  {
+    "text": "let's set an alarm for 9 now",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "lights off",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "please set air conditioner to 70 right now",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "i want to set a reminder",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i want to make it louder now",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "could you play music right now",
+    "intent": "play_music"
+  },
+  {
+    "text": "delete alarm for me",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "switch to sleep immediately",
+    "intent": "sleep"
+  },
+  {
+    "text": "can you turn off sound please",
+    "intent": "mute"
+  },
+  {
+    "text": "i want to temperature 68 degrees please",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "mute all notifications now",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "goodnight for me",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to turn off music",
+    "intent": "stop_music"
+  },
+  {
+    "text": "i want to disable alarm please",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "play next please",
+    "intent": "play_next"
+  },
+  {
+    "text": "pause music now",
+    "intent": "stop_music"
+  },
+  {
+    "text": "i want to pause music please",
+    "intent": "stop_music"
+  },
+  {
+    "text": "i want to reboot now",
+    "intent": "reboot"
+  },
+  {
+    "text": "could you switch lights off",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "light off",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "turn on lamp now",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "can you battery remaining right now",
+    "intent": "query_battery"
+  },
+  {
+    "text": "i want to lights pls right now",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "can you play music now",
+    "intent": "play_music"
+  },
+  {
+    "text": "make it louder immediately",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "pls stop audio",
+    "intent": "stop_music"
+  },
+  {
+    "text": "let's stop right now please",
+    "intent": "emergency_stop"
+  },
+  {
+    "text": "i need to sleep right now",
+    "intent": "sleep"
+  },
+  {
+    "text": "can you turn off audio immediately",
+    "intent": "mute"
+  },
+  {
+    "text": "i need to play next",
+    "intent": "play_next"
+  },
+  {
+    "text": "can you turn off audio please",
+    "intent": "mute"
+  },
+  {
+    "text": "i want to reboot the device now",
+    "intent": "reboot"
+  },
+  {
+    "text": "please play next song now",
+    "intent": "play_next"
+  },
+  {
+    "text": "i want to lower sound now",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "could you daylight mode right now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "let's mute volume please",
+    "intent": "mute"
+  },
+  {
+    "text": "dim lights to 20 please",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "i want to sleep mode for me",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to mute volume right now",
+    "intent": "mute"
+  },
+  {
+    "text": "could you forward please",
+    "intent": "play_next"
+  },
+  {
+    "text": "i want to create a reminder please",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "let's activate silent mode please",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "can you start playing please",
+    "intent": "play_music"
+  },
+  {
+    "text": "i want to decrease sound immediately",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "can you cancel wake up right now",
+    "intent": "cancel_alarm"
+  },
+  {
+    "text": "please music on right now",
+    "intent": "play_music"
+  },
+  {
+    "text": "pause music",
+    "intent": "stop_music"
+  },
+  {
+    "text": "check power level",
+    "intent": "query_battery"
+  },
+  {
+    "text": "pls set cooling to 71 immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "could you tell me a story now",
+    "intent": "unknown"
+  },
+  {
+    "text": "set wake up alarm",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "can you put device to sleep please",
+    "intent": "sleep"
+  },
+  {
+    "text": "i want to hello there",
+    "intent": "unknown"
+  },
+  {
+    "text": "could you volume down",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "can you wake device right now",
+    "intent": "wake"
+  },
+  {
+    "text": "could you skip to next for me",
+    "intent": "play_next"
+  },
+  {
+    "text": "turn off the light",
+    "intent": "control_light_off"
+  },
+  {
+    "text": "i need to boost volume for me",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "set light temperature now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "what's the weather",
+    "intent": "unknown"
+  },
+  {
+    "text": "pls silence audio immediately",
+    "intent": "mute"
+  },
+  {
+    "text": "could you change color temperature now",
+    "intent": "set_color_temp"
+  },
+  {
+    "text": "turn off music",
+    "intent": "stop_music"
+  },
+  {
+    "text": "how are you",
+    "intent": "unknown"
+  },
+  {
+    "text": "let's wake up device now",
+    "intent": "wake"
+  },
+  {
+    "text": "i want to reboot for me",
+    "intent": "reboot"
+  },
+  {
+    "text": "please switch lights on",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "please set brightness to 50 immediately",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "turn on lamp please",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "can you enable silent mode",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "please turn off sound for me",
+    "intent": "mute"
+  },
+  {
+    "text": "adjust brightness for me",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "i need to decrease sound for me",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "i want to reboot now right now",
+    "intent": "reboot"
+  },
+  {
+    "text": "please battery percentage immediately",
+    "intent": "query_battery"
+  },
+  {
+    "text": "set wake up alarm now",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "let's set temp to 73 pls",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "please enter sleep mode immediately",
+    "intent": "sleep"
+  },
+  {
+    "text": "let's ac temperature 75 immediately",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "could you alarm at 8 o'clock please",
+    "intent": "set_alarm"
+  },
+  {
+    "text": "i want to change brightness for me",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "i need to battery level please",
+    "intent": "query_battery"
+  },
+  {
+    "text": "tell me a joke",
+    "intent": "unknown"
+  },
+  {
+    "text": "do not disturb for me",
+    "intent": "set_silent_mode"
+  },
+  {
+    "text": "can you mute audio right now",
+    "intent": "mute"
+  },
+  {
+    "text": "sleep right now",
+    "intent": "sleep"
+  },
+  {
+    "text": "can you lower sound right now",
+    "intent": "decrease_volume"
+  },
+  {
+    "text": "let's play next song please",
+    "intent": "play_next"
+  },
+  {
+    "text": "could you last track",
+    "intent": "play_previous"
+  },
+  {
+    "text": "please go to sleep now please",
+    "intent": "sleep"
+  },
+  {
+    "text": "can you adjust light level for me",
+    "intent": "set_brightness"
+  },
+  {
+    "text": "can you go to sleep immediately",
+    "intent": "sleep"
+  },
+  {
+    "text": "i need to set a reminder",
+    "intent": "set_reminder"
+  },
+  {
+    "text": "i need to turn up volume immediately",
+    "intent": "increase_volume"
+  },
+  {
+    "text": "could you set temp to 73 please",
+    "intent": "set_ac_temp"
+  },
+  {
+    "text": "i want to light on for me",
+    "intent": "control_light_on"
+  },
+  {
+    "text": "let's what's the weather",
+    "intent": "unknown"
+  }
+]
