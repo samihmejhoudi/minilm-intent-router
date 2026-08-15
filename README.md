@@ -1,134 +1,88 @@
 # MiniLM Intent Router
 
-A high-performance intent classification system for voice commands, achieving **95.05% Macro F1** score.
+Intent classification for smart home voice commands. Takes text like "turn on the lights" and routes it to one of 22 predefined intents, using a fine-tuned `sentence-transformers/all-MiniLM-L6-v2`.
+
+Current results: 96.67% accuracy, 0.9505 Macro F1 on the held-out test set (requirement was 0.70). 20 of 22 intents hit 100% F1 — the two that don't are `increase_volume` and `decrease_volume`, covered below.
 
 ---
 
-## 📋 Project Overview
+## Architecture
 
-This project classifies user utterances into 22 predefined intents for smart home and device control.
+![Architecture](docs/architecture.png)
 
-**Performance:**
-- ✅ Macro F1: **0.9505** (requirement: ≥0.70)
-- ✅ Accuracy: **96.67%**
-- ✅ 20/22 intents achieve perfect 100% F1 score
+Training is a one-time offline step: `data_generation.py` builds a synthetic dataset from hand-written templates for each intent, `train.py` fine-tunes MiniLM on it, and `evaluate.py` checks the result against the test set and writes out the confusion matrix. The resulting model is saved to `models/final_model/`.
+
+At inference time, `api/main.py` loads that model once when the FastAPI server starts. Each request to `/predict` runs a single forward pass: text goes through the tokenizer, then the 6-layer MiniLM encoder produces a 384-dim sentence embedding, a linear classification head turns that into 22 logits, and softmax converts those into probabilities. The response includes the predicted intent, its confidence, and the top-3 candidates.
 
 ---
 
-## 🚀 Setup
-> ⚠️ **Note:** Model files are not included in this repo (too large for GitHub).
-> You must run the training steps below to generate them before using the API.
-### 1. Install Dependencies
+## Setup
+
+Model files aren't included in this repo — they're too large for GitHub. You need to run the training steps below before the API will work.
+
 ```bash
-# Create and activate virtual environment
 python -m venv venv
 
-# Windows:
+# Windows
 venv\Scripts\activate
-
-# Mac/Linux:
+# Mac/Linux
 source venv/bin/activate
 
-# Install packages
 pip install -r requirements.txt
 ```
 
 ---
 
-## 🔧 How to Run
+## Running it
 
-### Step 1: Generate Training Data
+**1. Generate training data**
 ```bash
 python src/data_generation.py
 ```
+Builds 2,200 samples (100 per intent) from the templates in `src/intent_templates.py`, splits them 70/15/15, and saves everything to `data/processed/`.
 
-**What this does:**
-- Generates 2,200 training samples (100 per intent)
-- Creates train/validation/test splits
-- Saves data to `data/processed/`
-
----
-
-### Step 2: Train the Model
+**2. Train the model**
 ```bash
 python src/train.py
 ```
+Fine-tunes MiniLM for 10 epochs. About 15-20 minutes on CPU. Saves to `models/final_model/`.
 
-**What this does:**
-- Trains MiniLM model for 10 epochs
-- Takes ~15-20 minutes on CPU
-- Saves model to `models/final_model/`
-
----
-
-### Step 3: Evaluate the Model
+**3. Evaluate**
 ```bash
 python src/evaluate.py
 ```
+Runs the trained model against the test set and prints accuracy, Macro F1, and per-intent metrics. Also writes the confusion matrix to `models/evaluation/confusion_matrix.png`.
 
-**What this does:**
-- Tests model on held-out test set
-- Shows Macro F1, accuracy, and per-intent metrics
-- Generates confusion matrix → `models/evaluation/confusion_matrix.png`
-- Saves results → `models/evaluation/evaluation_results.json`
-
-**Expected output:**
+Expected output:
 ```
 Accuracy: 0.9667
 Macro F1: 0.9505
-✅ SUCCESS! Macro F1 (0.9505) meets requirement (≥ 0.70)
+SUCCESS! Macro F1 (0.9505) meets requirement (>= 0.70)
 ```
 
----
-
-### Step 4: Start the API Service
+**4. Start the API**
 ```bash
 uvicorn api.main:app --reload
 ```
+Runs on `http://localhost:8000` and loads the trained model at startup.
 
-**What this does:**
-- Starts FastAPI server on `http://localhost:8000`
-- Loads the trained model
-- Exposes prediction endpoints
+**5. Test it**
 
----
+Interactive docs at `http://localhost:8000/docs` — open `POST /predict`, click "Try it out", and send something like `{"text": "turn on the lights"}`.
 
-### Step 5: Test the API
-
-**Option 1: Interactive Documentation (Browser)**
-
-Open your browser and go to:
-```
-http://localhost:8000/docs
-```
-
-Then:
-1. Click on **POST /predict** (green button)
-2. Click **"Try it out"**
-3. Enter test data:
-```json
-   {
-     "text": "turn on the lights"
-   }
-```
-4. Click **"Execute"**
-5. See the prediction results below
-
-**Option 2: Using curl (Command Line)**
+Or from the command line:
 ```bash
 curl -X POST "http://localhost:8000/predict" \
   -H "Content-Type: application/json" \
   -d "{\"text\": \"play some music\"}"
 ```
 
-**Option 3: Run Test Script**
-```bash
-python test_api.py
-```
+Or just run `python test_api.py`.
 
 ---
 
-## 📊 API Response Format
+## API response format
+
 ```json
 {
   "intent": "control_light_on",
@@ -142,15 +96,11 @@ python test_api.py
 }
 ```
 
-**Fields:**
-- `intent`: Predicted intent name
-- `confidence`: Confidence score (0-1)
-- `rejected`: True if confidence below threshold (0.5)
-- `topk`: Top-3 predictions with probabilities
+`confidence` is the model's probability for the top intent. `rejected` is true if that confidence falls below the threshold in `config.yaml` (default 0.5). `topk` gives the top-3 predictions so a caller can build fallback logic on top if needed.
 
 ---
 
-## 🎯 Supported Intents (22 total)
+## Supported intents (22 total)
 
 - System: `emergency_stop`, `sleep`, `wake`, `reboot`, `query_battery`, `set_silent_mode`
 - Audio: `increase_volume`, `decrease_volume`, `mute`, `play_music`, `stop_music`, `play_previous`, `play_next`
@@ -161,82 +111,70 @@ python test_api.py
 
 ---
 
-## 📁 Project Structure
+## Project structure
+
 ```
 minilm-intent-router/
 ├── src/
-│   ├── data_generation.py  # Step 1: Generate data
-│   ├── train.py            # Step 2: Train model
-│   ├── evaluate.py         # Step 3: Evaluate model
+│   ├── data_generation.py
+│   ├── train.py
+│   ├── evaluate.py
+│   ├── intent_templates.py
 │   └── dataset.py
 ├── api/
-│   └── main.py             # Step 4: API service
+│   └── main.py
 ├── models/
-│   ├── final_model/        # Trained model
-│   └── evaluation/         # Results & confusion matrix
+│   ├── final_model/        # trained model (not in repo)
+│   └── evaluation/         # metrics + confusion matrix (not in repo)
 ├── data/
-│   └── processed/          # Training data
-├── config.yaml             # Configuration
+│   └── processed/          # generated training data
+├── docs/
+│   ├── architecture.png
+│   └── confusion_matrix.png
+├── config.yaml
 ├── requirements.txt
 └── README.md
 ```
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
-Edit `config.yaml` to change settings:
+`config.yaml` controls training and inference:
+
 ```yaml
 training:
-  num_epochs: 10           # Number of training epochs
-  batch_size: 32           # Batch size
-  learning_rate: 0.00002   # Learning rate
+  num_epochs: 10
+  batch_size: 32
+  learning_rate: 0.00002
 
 inference:
-  confidence_threshold: 0.5  # Reject below this confidence
-  top_k: 3                   # Return top-3 predictions
+  confidence_threshold: 0.5
+  top_k: 3
 ```
 
 ---
 
-## 📈 Results Summary
+## Results
 
-**Test Set Performance:**
-- Accuracy: 96.67%
-- Macro F1: 0.9505 (requirement: ≥0.70) ✅
-- 20 out of 22 intents: 100% F1 score
+Test set: 96.67% accuracy, 0.9505 Macro F1, 0.9758 macro precision, 0.9618 macro recall.
 
-**Confusion Matrix:**
-Available at `models/evaluation/confusion_matrix.png`
+![Confusion Matrix](docs/confusion_matrix.png)
 
----
+Every intent lands cleanly on the diagonal except one pair: `increase_volume` and `decrease_volume`. The confusion isn't symmetric — most `increase_volume` test examples get predicted as `decrease_volume`, but almost none go the other way. Looking at `intent_templates.py`, the two intents are built from nearly mirrored phrase lists ("turn it up" / "turn it down", "louder" / "quieter", "raise volume" / "lower volume"), wrapped in the same shared prefixes and suffixes. The only thing distinguishing the two classes in training is a single word, which isn't enough signal for the model to lock onto reliably. Everything else in the intent set is unaffected.
 
-## 🔍 Quick Command Reference
-```bash
-# Full pipeline (run in order):
-python src/data_generation.py    # Generate data
-python src/train.py               # Train model (~20 min)
-python src/evaluate.py            # Evaluate model
-uvicorn api.main:app --reload     # Start API
-
-# Then open browser:
-http://localhost:8000/docs        # Interactive API testing
-```
+Regenerating `models/evaluation/confusion_matrix.png` after any retraining will produce an updated version of this image.
 
 ---
 
-## 📝 Requirements
+## Confidence values
 
-- Python 3.8+
-- 4GB RAM minimum
-- CPU compatible (GPU optional)
-- Dependencies in `requirements.txt`
+Individual predictions typically land around 20-40% confidence rather than 90%+. This is expected, not a bug — softmax spreads probability across all 22 classes, so with more classes each individual probability is naturally lower. What matters is that the top-ranked prediction is correct, which the 96.67% test accuracy confirms it usually is.
 
 ---
 
-## 🎓 Notes
+## Notes
 
-- Training takes ~15-20 minutes on CPU, ~3-5 minutes on GPU
-- Model is small and efficient (~22M parameters)
-- API uses conservative confidence thresholding for production safety
-- Evaluation metrics are what matter for assessment
+- Training takes about 15-20 minutes on CPU, 3-5 minutes on GPU.
+- Model is ~22M parameters, CPU-compatible.
+- Python 3.8+, 4GB RAM minimum.
