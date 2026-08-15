@@ -2,7 +2,7 @@
 
 Intent classification for smart home voice commands. Takes text like "turn on the lights" and routes it to one of 22 predefined intents, using a fine-tuned `sentence-transformers/all-MiniLM-L6-v2`.
 
-Current results: 96.67% accuracy, 0.9505 Macro F1 on the held-out test set (requirement was 0.70). 20 of 22 intents hit 100% F1 — the two that don't are `increase_volume` and `decrease_volume`, covered below.
+Current results: 96.67% accuracy, 0.9505 Macro F1 on the held-out test set (requirement was 0.70). 20 of 22 intents hit 100% F1 the two that don't are `increase_volume` and `decrease_volume`, covered below.
 
 ---
 
@@ -18,7 +18,7 @@ At inference time, `api/main.py` loads that model once when the FastAPI server s
 
 ## Setup
 
-Model files aren't included in this repo — they're too large for GitHub. You need to run the training steps below before the API will work.
+Model files aren't included in this repo they're too large for GitHub. You need to run the training steps below before the API will work.
 
 ```bash
 python -m venv venv
@@ -161,7 +161,7 @@ Test set: 96.67% accuracy, 0.9505 Macro F1, 0.9758 macro precision, 0.9618 macro
 
 ![Confusion Matrix](docs/confusion_matrix.png)
 
-Every intent lands cleanly on the diagonal except one pair: `increase_volume` and `decrease_volume`. The confusion isn't symmetric — most `increase_volume` test examples get predicted as `decrease_volume`, but almost none go the other way. Looking at `intent_templates.py`, the two intents are built from nearly mirrored phrase lists ("turn it up" / "turn it down", "louder" / "quieter", "raise volume" / "lower volume"), wrapped in the same shared prefixes and suffixes. The only thing distinguishing the two classes in training is a single word, which isn't enough signal for the model to lock onto reliably. Everything else in the intent set is unaffected.
+Every intent lands cleanly on the diagonal except one pair: `increase_volume` and `decrease_volume`. The confusion isn't symmetric  most `increase_volume` test examples get predicted as `decrease_volume`, but almost none go the other way. Looking at `intent_templates.py`, the two intents are built from nearly mirrored phrase lists ("turn it up" / "turn it down", "louder" / "quieter", "raise volume" / "lower volume"), wrapped in the same shared prefixes and suffixes. The only thing distinguishing the two classes in training is a single word, which isn't enough signal for the model to lock onto reliably. Everything else in the intent set is unaffected.
 
 Regenerating `models/evaluation/confusion_matrix.png` after any retraining will produce an updated version of this image.
 
@@ -169,7 +169,7 @@ Regenerating `models/evaluation/confusion_matrix.png` after any retraining will 
 
 ## Confidence values
 
-Individual predictions typically land around 20-40% confidence rather than 90%+. This is expected, not a bug — softmax spreads probability across all 22 classes, so with more classes each individual probability is naturally lower. What matters is that the top-ranked prediction is correct, which the 96.67% test accuracy confirms it usually is.
+Individual predictions typically land around 20-40% confidence rather than 90%+. This is expected, not a bug softmax spreads probability across all 22 classes, so with more classes each individual probability is naturally lower. What matters is that the top-ranked prediction is correct, which the 96.67% test accuracy confirms it usually is.
 
 ---
 
